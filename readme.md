@@ -79,7 +79,7 @@ Each `.` that is printed indicated 5% of the dataset has been passed through the
 ### Example
 This example is masala-merging districts from the covid vaccination data to LGD district names.
 ```
-use tests/covid_vacc_ex, clear
+use tests/data/covid_vacc_ex, clear
 
 /* create district and state variables that match the name in the key */
 gen lgd_state_name = state
