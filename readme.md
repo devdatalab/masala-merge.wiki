@@ -35,7 +35,7 @@ Required:
 
 Optional:
 - `idmaster`: unique id for the master dataset, created internally as varlist-s1 if not specified, in which case data must be unique on varlist-s1.
-- `idmaster`: unique id for the using dataset, created internally as varlist-s1 if not specified, in which case data must be unique on varlist-s1.
+- `idusing`: unique id for the using dataset, created internally as varlist-s1 if not specified, in which case data must be unique on varlist-s1.
 - `listvars`: any variables you want retained to help identify manual matches manual_file: the full filepath for the csv that contains manual matches
 - `csvsort`: the variable on which you want to sort the csv of unmatched observations
 - `method`: which methods to use in the merge; options are: levonly, rlonly (running lev_merge or reclink only). unspecified runs both
